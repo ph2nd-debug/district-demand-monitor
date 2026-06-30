@@ -1,0 +1,439 @@
+{
+  "keywords": [
+    "behavior technician",
+    "registered behavior technician",
+    "RBT",
+    "behavior intervention",
+    "behavior specialist",
+    "BCBA",
+    "behavior therapist",
+    "behavioral therapist",
+    "paraprofessional special education",
+    "paraprofessional",
+    "paraeducator",
+    "instructional aide special education",
+    "instructional assistant special education",
+    "SLP",
+    "speech language pathologist",
+    "speech-language pathologist",
+    "speech therapist",
+    "ASL interpreter",
+    "American Sign Language interpreter",
+    "sign language interpreter",
+    "school psychologist"
+  ],
+  "stale_days": 30,
+  "target_districts": [
+    {
+      "name": "San Jose Unified School District",
+      "aliases": [
+        "san jose unified"
+      ],
+      "status": "current_market",
+      "board_url": "https://simbli.eboardsolutions.com/index.aspx?S=36030421"
+    },
+    {
+      "name": "Evergreen School District",
+      "aliases": [
+        "evergreen school district",
+        "evergreen elementary"
+      ],
+      "status": "client",
+      "board_url": "https://go.boarddocs.com/ca/eesd/Board.nsf/Public"
+    },
+    {
+      "name": "Campbell Union School District",
+      "aliases": [
+        "campbell union school",
+        "campbell usd"
+      ],
+      "status": "target",
+      "board_url": "https://www.campbellusd.org/agenda"
+    },
+    {
+      "name": "Campbell Union High School District",
+      "aliases": [
+        "campbell union high"
+      ],
+      "status": "target",
+      "board_url": "https://cuhsd.community.diligentoneplatform.com/Portal/"
+    },
+    {
+      "name": "Santa Clara Unified School District",
+      "aliases": [
+        "santa clara unified"
+      ],
+      "status": "target",
+      "board_url": "https://go.boarddocs.com/ca/santaclarausd/Board.nsf/Public"
+    },
+    {
+      "name": "East Side Union High School District",
+      "aliases": [
+        "east side union"
+      ],
+      "status": "target",
+      "board_url": "https://go.boarddocs.com/ca/esuhsd/Board.nsf/vpublic?open="
+    },
+    {
+      "name": "Franklin-McKinley School District",
+      "aliases": [
+        "franklin-mckinley",
+        "franklin mckinley"
+      ],
+      "status": "target",
+      "board_url": "https://www.fmsd.org/board-of-education/current-agendas-and-minutes-new"
+    },
+    {
+      "name": "Alum Rock Union Elementary School District",
+      "aliases": [
+        "alum rock"
+      ],
+      "status": "target",
+      "board_url": "https://www.arusd.org/about-us/board-of-trustees/board-agendas"
+    },
+    {
+      "name": "Oak Grove School District",
+      "aliases": [
+        "oak grove school district"
+      ],
+      "status": "target",
+      "board_url": "https://go.boarddocs.com/ca/ogsd/Board.nsf/public"
+    },
+    {
+      "name": "Cambrian School District",
+      "aliases": [
+        "cambrian"
+      ],
+      "status": "target",
+      "board_url": "https://cambrianpublic.ic-board.com/"
+    },
+    {
+      "name": "Union School District",
+      "aliases": [
+        "union school district"
+      ],
+      "status": "target",
+      "board_url": "https://go.boarddocs.com/ca/unionsd/Board.nsf/Public"
+    },
+    {
+      "name": "Moreland School District",
+      "aliases": [
+        "moreland"
+      ],
+      "status": "target",
+      "board_url": "https://go.boarddocs.com/ca/moreland/Board.nsf/vpublic?open="
+    },
+    {
+      "name": "Berryessa Union School District",
+      "aliases": [
+        "berryessa"
+      ],
+      "status": "target",
+      "board_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030528"
+    },
+    {
+      "name": "Milpitas Unified School District",
+      "aliases": [
+        "milpitas unified"
+      ],
+      "status": "target",
+      "board_url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030333"
+    },
+    {
+      "name": "Mt. Pleasant Elementary School District",
+      "aliases": [
+        "mt. pleasant",
+        "mount pleasant elementary"
+      ],
+      "status": "target",
+      "board_url": "https://go.boarddocs.com/ca/mpesd/Board.nsf/Public"
+    },
+    {
+      "name": "Orchard School District",
+      "aliases": [
+        "orchard school district"
+      ],
+      "status": "target",
+      "board_url": "https://www.orchardsd.org/page/board-meetings"
+    },
+    {
+      "name": "Luther Burbank School District",
+      "aliases": [
+        "luther burbank"
+      ],
+      "status": "target",
+      "board_url": "https://agendaonline.net/public/lutherburbanksd"
+    },
+    {
+      "name": "Santa Clara County Office of Education",
+      "aliases": [
+        "santa clara county office",
+        "sccoe"
+      ],
+      "status": "target",
+      "board_url": "https://go.boarddocs.com/ca/sccoe/Board.nsf/Public"
+    },
+    {
+      "name": "Fremont Unified School District",
+      "aliases": ["fremont unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Newark Unified School District",
+      "aliases": ["newark unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "New Haven Unified School District",
+      "aliases": ["new haven unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Hayward Unified School District",
+      "aliases": ["hayward unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Castro Valley Unified School District",
+      "aliases": ["castro valley unified", "castro valley"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "San Leandro Unified School District",
+      "aliases": ["san leandro unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "San Lorenzo Unified School District",
+      "aliases": ["san lorenzo unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Oakland Unified School District",
+      "aliases": ["oakland unified", "ousd"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Alameda Unified School District",
+      "aliases": ["alameda unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Berkeley Unified School District",
+      "aliases": ["berkeley unified", "busd"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Albany Unified School District",
+      "aliases": ["albany unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Emery Unified School District",
+      "aliases": ["emery unified", "emeryville"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Piedmont Unified School District",
+      "aliases": ["piedmont unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Pleasanton Unified School District",
+      "aliases": ["pleasanton unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Dublin Unified School District",
+      "aliases": ["dublin unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Livermore Valley Joint Unified School District",
+      "aliases": ["livermore valley", "livermore valley joint unified", "livermore unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "West Contra Costa Unified School District",
+      "aliases": ["west contra costa unified", "wccusd"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "John Swett Unified School District",
+      "aliases": ["john swett unified", "john swett"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Martinez Unified School District",
+      "aliases": ["martinez unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Mt. Diablo Unified School District",
+      "aliases": ["mt. diablo unified", "mount diablo unified", "mt diablo"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Acalanes Union High School District",
+      "aliases": ["acalanes union high", "acalanes union"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Lafayette School District",
+      "aliases": ["lafayette school district", "lafayette"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Moraga School District",
+      "aliases": ["moraga school district", "moraga"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Orinda Union School District",
+      "aliases": ["orinda union", "orinda"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Walnut Creek School District",
+      "aliases": ["walnut creek school", "walnut creek"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "San Ramon Valley Unified School District",
+      "aliases": ["san ramon valley unified", "san ramon valley", "srvusd"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Benicia Unified School District",
+      "aliases": ["benicia unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Vallejo City Unified School District",
+      "aliases": ["vallejo city unified", "vallejo unified", "vcusd"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Antioch Unified School District",
+      "aliases": ["antioch unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Pittsburg Unified School District",
+      "aliases": ["pittsburg unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Brentwood Union School District",
+      "aliases": ["brentwood union school", "brentwood union"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Oakley Union Elementary School District",
+      "aliases": ["oakley union elementary", "oakley union"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Liberty Union High School District",
+      "aliases": ["liberty union high", "liberty union"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Byron Union School District",
+      "aliases": ["byron union"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Knightsen Elementary School District",
+      "aliases": ["knightsen elementary", "knightsen"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Sunol Glen Unified School District",
+      "aliases": ["sunol glen unified", "sunol glen"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Canyon School District",
+      "aliases": ["canyon school district", "canyon"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Fairfield-Suisun Unified School District",
+      "aliases": ["fairfield-suisun unified", "fairfield suisun unified", "fairfield-suisun"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Travis Unified School District",
+      "aliases": ["travis unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Vacaville Unified School District",
+      "aliases": ["vacaville unified"],
+      "status": "target",
+      "board_url": ""
+    },
+    {
+      "name": "Dixon Unified School District",
+      "aliases": ["dixon unified"],
+      "status": "target",
+      "board_url": ""
+    }
+  ],
+  "board_agenda_keywords": [
+    "nonpublic agency",
+    "non-public agency",
+    "NPA",
+    "staffing agency",
+    "staffing services",
+    "behavior services",
+    "behavioral health contract",
+    "contract for special education services"
+  ],
+  "edjoin": {
+    "search_url": "https://www.edjoin.org/Home/Jobs",
+    "api_url_override": "",
+    "request_delay_seconds": 3,
+    "user_agent": "PacificWorkforceGroup-DemandMonitor/1.0 (business development research; contact: philip@pacificworkforcegroup.com)"
+  }
+}
